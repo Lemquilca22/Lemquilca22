@@ -13,4 +13,4 @@
 ## Current projects
 
 * [PokeApi Web](https://pokeapi-web.onrender.com) - App to browse Pokémon stats and abilities using the PokéAPI, built with Spring Boot and Thymeleaf.
-* [AgendaContactos 2.0](https://github.com/Lemquilca22/AgendaContactos2.0) - A terminal-based contact management system applying the MVC pattern in Java.
+* [Weather App FX](https://github.com/Lemquilca22/Weather-App-JFX) - A desktop weather application built in JavaFX that integrates the Open-Meteo API to display real-time climate data and weather icons.
